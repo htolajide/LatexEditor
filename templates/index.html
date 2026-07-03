@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LaTeX Editor Pro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/theme/dracula.min.css">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container" id="split-container">
+        <!-- File Explorer Pane -->
+        <div class="pane file-explorer" id="pane1">
+            <div class="pane-header">
+                <h3><i class="fas fa-folder-open"></i> Explorer</h3>
+                <div class="header-actions">
+                    <button id="newProjectBtn" class="btn-icon" title="New Project"><i class="fas fa-plus"></i></button>
+                    <button id="uploadProjectBtn" class="btn-icon" title="Upload Project"><i class="fas fa-upload"></i></button>
+                </div>
+            </div>
+            <div class="file-list" id="projectList"></div>
+        </div>
+
+        <!-- Editor Pane -->
+        <div class="pane editor-pane" id="pane2">
+            <div class="pane-header">
+                <h3 id="currentFile"><i class="fas fa-file-code"></i> No file selected</h3>
+                <div class="actions">
+                    <button id="saveBtn" class="btn btn-save" disabled><i class="fas fa-save"></i> Save</button>
+                    <button id="compileBtn" class="btn btn-compile" disabled><i class="fas fa-play"></i> Compile</button>
+                    <button id="downloadBtn" class="btn btn-download" disabled><i class="fas fa-download"></i> PDF</button>
+                </div>
+            </div>
+            <div class="editor-container">
+                <textarea id="editor-code"></textarea>
+            </div>
+        </div>
+
+        <!-- Output/PDF Pane -->
+        <div class="pane output-pane" id="pane3">
+            <div class="pane-header">
+                <h3><i class="fas fa-terminal"></i> Output / Preview</h3>
+                <div class="header-actions">
+                    <button id="viewLogBtn" class="btn-icon active-view" title="Show Log"><i class="fas fa-list"></i></button>
+                    <button id="viewPdfBtn" class="btn-icon" title="Show PDF"><i class="fas fa-file-pdf"></i></button>
+                    <button id="clearOutputBtn" class="btn-icon" title="Clear"><i class="fas fa-trash"></i></button>
+                </div>
+            </div>
+            <div class="output-container">
+                <div id="logView">
+                    <pre id="outputLog">Ready. Select a file and click Compile.</pre>
+                </div>
+                <div id="pdfView" style="display: none;">
+                    <iframe id="pdfFrame" src=""></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden input for folder upload -->
+    <input type="file" id="folderUploadInput" webkitdirectory directory multiple style="display: none;">
+
+    <!-- New Project Modal -->
+    <div id="newProjectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Create New Project</h2>
+            <input type="text" id="newProjectName" placeholder="Project Name" autocomplete="off">
+            <button id="confirmNewProject" class="btn btn-save">Create</button>
+        </div>
+    </div>
+
+    <!-- Notification Modal -->
+    <div id="notificationModal" class="notification-modal">
+        <div class="notification-content">
+            <div class="notification-header">
+                <span id="notificationTitle">Notification</span>
+                <button class="notification-close" onclick="closeNotification()">&times;</button>
+            </div>
+            <div class="notification-body" id="notificationMessage">Message</div>
+            <div class="notification-footer">
+                <button class="btn btn-primary" onclick="closeNotification()">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/split.js/1.6.5/split.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/stex/stex.min.js"></script>
+    <script src="/static/js/editor.js"></script>
+</body>
+</html>

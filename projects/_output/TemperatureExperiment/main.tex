@@ -1,0 +1,617 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{float}
+
+\title{Experimental Characterization of Multilayer Fiber-Optic FPI Sensors}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section{Experimental Characterization of Multilayer FPI Sensors}
+
+This section presents the comprehensive experimental characterization of three different multilayer fiber-optic Fabry-Pérot interferometer (FPI) sensor configurations: Si/SiO$_2$, TiO$_2$/HfO$_2$, and TiO$_2$/SiO$_2$. Each sensor type was fabricated with multiple sensors (Sensor 1 through Sensor 4) to ensure reproducibility and statistical reliability. Each sensor was subjected to refractive index (RI) variations, standard temperature (T) measurements, and liquid crystal (LC) temperature measurements to evaluate their sensing performance across different physical parameters and functionalized coatings.
+
+\subsection{Si/SiO$_2$ Sensor Characterization}
+
+The Si/SiO$_2$ sensor demonstrates strong thermal and refractive index sensitivity due to the high refractive index contrast between silicon ($n \approx 3.48$) and silica ($n \approx 1.45$). The experimental results from four independently fabricated sensors reveal consistent resonance shifts in response to both temperature variations and RI changes.
+
+\subsubsection*{Refractive Index Measurements}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-RI_Sensor1_spectral.png}
+        \caption{RI spectral response - Sensor 1}
+        \label{fig:si_sio2_ri_spec_s1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-RI_Sensor1_sensitivity.png}
+        \caption{RI sensitivity - Sensor 1}
+        \label{fig:si_sio2_ri_sens_s1}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-RI_Sensor2_spectral.png}
+        \caption{RI spectral response - Sensor 2}
+        \label{fig:si_sio2_ri_spec_s2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-RI_Sensor2_sensitivity.png}
+        \caption{RI sensitivity - Sensor 2}
+        \label{fig:si_sio2_ri_sens_s2}
+    \end{subfigure}
+    
+    \caption{RI characterization of Si/SiO$_2$ FPI sensors (Sensors 1 and 2) showing spectral response and sensitivity analysis.}
+    \label{fig:si_sio2_ri_s1s2}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-RI_Sensor3_spectral.png}
+        \caption{RI spectral response - Sensor 3}
+        \label{fig:si_sio2_ri_spec_s3}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-RI_Sensor3_sensitivity.png}
+        \caption{RI sensitivity - Sensor 3}
+        \label{fig:si_sio2_ri_sens_s3}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-RI_Sensor4_spectral.png}
+        \caption{RI spectral response - Sensor 4}
+        \label{fig:si_sio2_ri_spec_s4}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-RI_Sensor4_sensitivity.png}
+        \caption{RI sensitivity - Sensor 4}
+        \label{fig:si_sio2_ri_sens_s4}
+    \end{subfigure}
+    
+    \caption{RI characterization of Si/SiO$_2$ FPI sensors (Sensors 3 and 4) showing spectral response and sensitivity analysis.}
+    \label{fig:si_sio2_ri_s3s4}
+\end{figure}
+
+\subsubsection*{Temperature Measurements}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-T_Sensor1_spectral.png}
+        \caption{Temperature spectral response - Sensor 1}
+        \label{fig:si_sio2_t_spec_s1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-T_Sensor1_sensitivity.png}
+        \caption{Temperature sensitivity - Sensor 1}
+        \label{fig:si_sio2_t_sens_s1}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-T_Sensor2_spectral.png}
+        \caption{Temperature spectral response - Sensor 2}
+        \label{fig:si_sio2_t_spec_s2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-T_Sensor2_sensitivity.png}
+        \caption{Temperature sensitivity - Sensor 2}
+        \label{fig:si_sio2_t_sens_s2}
+    \end{subfigure}
+    
+    \caption{Temperature characterization of Si/SiO$_2$ FPI sensors (Sensors 1 and 2) showing spectral response and sensitivity analysis.}
+    \label{fig:si_sio2_t_s1s2}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-T_Sensor3_spectral.png}
+        \caption{Temperature spectral response - Sensor 3}
+        \label{fig:si_sio2_t_spec_s3}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-T_Sensor3_sensitivity.png}
+        \caption{Temperature sensitivity - Sensor 3}
+        \label{fig:si_sio2_t_sens_s3}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-T_Sensor4_spectral.png}
+        \caption{Temperature spectral response - Sensor 4}
+        \label{fig:si_sio2_t_spec_s4}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-T_Sensor4_sensitivity.png}
+        \caption{Temperature sensitivity - Sensor 4}
+        \label{fig:si_sio2_t_sens_s4}
+    \end{subfigure}
+    
+    \caption{Temperature characterization of Si/SiO$_2$ FPI sensors (Sensors 3 and 4) showing spectral response and sensitivity analysis.}
+    \label{fig:si_sio2_t_s3s4}
+\end{figure}
+
+\subsubsection*{Liquid Crystal (LC) Temperature Measurements}
+
+The integration of a Liquid Crystal (LC) layer onto the FPI sensors introduces a highly thermo-responsive medium. LCs exhibit significant refractive index changes, particularly near their phase transition temperatures, which drastically alters the thermal sensitivity and spectral response of the underlying FPI structure.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-LC-T_Sensor1_spectral.png}
+        \caption{LC-T spectral response - Sensor 1}
+        \label{fig:si_sio2_lct_spec_s1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-LC-T_Sensor1_sensitivity.png}
+        \caption{LC-T sensitivity - Sensor 1}
+        \label{fig:si_sio2_lct_sens_s1}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-LC-T_Sensor2_spectral.png}
+        \caption{LC-T spectral response - Sensor 2}
+        \label{fig:si_sio2_lct_spec_s2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/Si-SiO2-LC-T_Sensor2_sensitivity.png}
+        \caption{LC-T sensitivity - Sensor 2}
+        \label{fig:si_sio2_lct_sens_s2}
+    \end{subfigure}
+    
+    \caption{LC-Temperature characterization of Si/SiO$_2$ FPI sensors (Sensors 1 and 2) showing spectral response and sensitivity analysis.}
+    \label{fig:si_sio2_lct_s1s2}
+\end{figure}
+
+\subsection{TiO$_2$/HfO$_2$ Sensor Characterization}
+
+The TiO$_2$/HfO$_2$ sensor configuration offers moderate refractive index contrast with enhanced thermal stability. Titanium dioxide ($n \approx 2.35$) and hafnium dioxide ($n \approx 2.00$) provide a balanced approach between sensitivity and mechanical robustness. The experimental results from four sensors demonstrate consistent performance across both measurement modalities.
+
+\subsubsection*{Refractive Index Measurements}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-RI_Sensor1_spectral.png}
+        \caption{RI spectral response - Sensor 1}
+        \label{fig:tio2_hfo2_ri_spec_s1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-RI_Sensor1_sensitivity.png}
+        \caption{RI sensitivity - Sensor 1}
+        \label{fig:tio2_hfo2_ri_sens_s1}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-RI_Sensor2_spectral.png}
+        \caption{RI spectral response - Sensor 2}
+        \label{fig:tio2_hfo2_ri_spec_s2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-RI_Sensor2_sensitivity.png}
+        \caption{RI sensitivity - Sensor 2}
+        \label{fig:tio2_hfo2_ri_sens_s2}
+    \end{subfigure}
+    
+    \caption{RI characterization of TiO$_2$/HfO$_2$ FPI sensors (Sensors 1 and 2) showing spectral response and sensitivity analysis.}
+    \label{fig:tio2_hfo2_ri_s1s2}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-RI_Sensor3_spectral.png}
+        \caption{RI spectral response - Sensor 3}
+        \label{fig:tio2_hfo2_ri_spec_s3}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-RI_Sensor3_sensitivity.png}
+        \caption{RI sensitivity - Sensor 3}
+        \label{fig:tio2_hfo2_ri_sens_s3}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-RI_Sensor4_spectral.png}
+        \caption{RI spectral response - Sensor 4}
+        \label{fig:tio2_hfo2_ri_spec_s4}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-RI_Sensor4_sensitivity.png}
+        \caption{RI sensitivity - Sensor 4}
+        \label{fig:tio2_hfo2_ri_sens_s4}
+    \end{subfigure}
+    
+    \caption{RI characterization of TiO$_2$/HfO$_2$ FPI sensors (Sensors 3 and 4) showing spectral response and sensitivity analysis.}
+    \label{fig:tio2_hfo2_ri_s3s4}
+\end{figure}
+
+\subsubsection*{Temperature Measurements}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-T_Sensor1_spectral.png}
+        \caption{Temperature spectral response - Sensor 1}
+        \label{fig:tio2_hfo2_t_spec_s1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-T_Sensor1_sensitivity.png}
+        \caption{Temperature sensitivity - Sensor 1}
+        \label{fig:tio2_hfo2_t_sens_s1}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-T_Sensor2_spectral.png}
+        \caption{Temperature spectral response - Sensor 2}
+        \label{fig:tio2_hfo2_t_spec_s2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-T_Sensor2_sensitivity.png}
+        \caption{Temperature sensitivity - Sensor 2}
+        \label{fig:tio2_hfo2_t_sens_s2}
+    \end{subfigure}
+    
+    \caption{Temperature characterization of TiO$_2$/HfO$_2$ FPI sensors (Sensors 1 and 2) showing spectral response and sensitivity analysis.}
+    \label{fig:tio2_hfo2_t_s1s2}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-T_Sensor3_spectral.png}
+        \caption{Temperature spectral response - Sensor 3}
+        \label{fig:tio2_hfo2_t_spec_s3}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-T_Sensor3_sensitivity.png}
+        \caption{Temperature sensitivity - Sensor 3}
+        \label{fig:tio2_hfo2_t_sens_s3}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-T_Sensor4_spectral.png}
+        \caption{Temperature spectral response - Sensor 4}
+        \label{fig:tio2_hfo2_t_spec_s4}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-T_Sensor4_sensitivity.png}
+        \caption{Temperature sensitivity - Sensor 4}
+        \label{fig:tio2_hfo2_t_sens_s4}
+    \end{subfigure}
+    
+    \caption{Temperature characterization of TiO$_2$/HfO$_2$ FPI sensors (Sensors 3 and 4) showing spectral response and sensitivity analysis.}
+    \label{fig:tio2_hfo2_t_s3s4}
+\end{figure}
+
+\subsubsection*{Liquid Crystal (LC) Temperature Measurements}
+
+Similar to the Si/SiO$_2$ configuration, the application of an LC layer on the TiO$_2$/HfO$_2$ sensors modifies the thermal response, leveraging the high thermo-optic coefficient of the liquid crystal material to enhance the overall wavelength shift per degree of temperature change.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-LC-T_Sensor1_spectral.png}
+        \caption{LC-T spectral response - Sensor 1}
+        \label{fig:tio2_hfo2_lct_spec_s1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-LC-T_Sensor1_sensitivity.png}
+        \caption{LC-T sensitivity - Sensor 1}
+        \label{fig:tio2_hfo2_lct_sens_s1}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-LC-T_Sensor2_spectral.png}
+        \caption{LC-T spectral response - Sensor 2}
+        \label{fig:tio2_hfo2_lct_spec_s2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-HfO2-LC-T_Sensor2_sensitivity.png}
+        \caption{LC-T sensitivity - Sensor 2}
+        \label{fig:tio2_hfo2_lct_sens_s2}
+    \end{subfigure}
+    
+    \caption{LC-Temperature characterization of TiO$_2$/HfO$_2$ FPI sensors (Sensors 1 and 2) showing spectral response and sensitivity analysis.}
+    \label{fig:tio2_hfo2_lct_s1s2}
+\end{figure}
+
+
+\subsection{TiO$_2$/SiO$_2$ Sensor Characterization}
+
+The TiO$_2$/SiO$_2$ sensor combines the high refractive index of titanium dioxide with the well-established properties of silica, offering an excellent compromise between sensitivity and fabrication practicality. This configuration demonstrates strong performance in both RI and temperature sensing applications across all four fabricated sensors.
+
+\subsubsection*{Refractive Index Measurements}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-RI_Sensor1_spectral.png}
+        \caption{RI spectral response - Sensor 1}
+        \label{fig:tio2_sio2_ri_spec_s1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-RI_Sensor1_sensitivity.png}
+        \caption{RI sensitivity - Sensor 1}
+        \label{fig:tio2_sio2_ri_sens_s1}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-RI_Sensor2_spectral.png}
+        \caption{RI spectral response - Sensor 2}
+        \label{fig:tio2_sio2_ri_spec_s2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-RI_Sensor2_sensitivity.png}
+        \caption{RI sensitivity - Sensor 2}
+        \label{fig:tio2_sio2_ri_sens_s2}
+    \end{subfigure}
+    
+    \caption{RI characterization of TiO$_2$/SiO$_2$ FPI sensors (Sensors 1 and 2) showing spectral response and sensitivity analysis.}
+    \label{fig:tio2_sio2_ri_s1s2}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-RI_Sensor3_spectral.png}
+        \caption{RI spectral response - Sensor 3}
+        \label{fig:tio2_sio2_ri_spec_s3}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-RI_Sensor3_sensitivity.png}
+        \caption{RI sensitivity - Sensor 3}
+        \label{fig:tio2_sio2_ri_sens_s3}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-RI_Sensor4_spectral.png}
+        \caption{RI spectral response - Sensor 4}
+        \label{fig:tio2_sio2_ri_spec_s4}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-RI_Sensor4_sensitivity.png}
+        \caption{RI sensitivity - Sensor 4}
+        \label{fig:tio2_sio2_ri_sens_s4}
+    \end{subfigure}
+    
+    \caption{RI characterization of TiO$_2$/SiO$_2$ FPI sensors (Sensors 3 and 4) showing spectral response and sensitivity analysis.}
+    \label{fig:tio2_sio2_ri_s3s4}
+\end{figure}
+
+\subsubsection*{Temperature Measurements}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-T_Sensor1_spectral.png}
+        \caption{Temperature spectral response - Sensor 1}
+        \label{fig:tio2_sio2_t_spec_s1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-T_Sensor1_sensitivity.png}
+        \caption{Temperature sensitivity - Sensor 1}
+        \label{fig:tio2_sio2_t_sens_s1}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-T_Sensor2_spectral.png}
+        \caption{Temperature spectral response - Sensor 2}
+        \label{fig:tio2_sio2_t_spec_s2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-T_Sensor2_sensitivity.png}
+        \caption{Temperature sensitivity - Sensor 2}
+        \label{fig:tio2_sio2_t_sens_s2}
+    \end{subfigure}
+    
+    \caption{Temperature characterization of TiO$_2$/SiO$_2$ FPI sensors (Sensors 1 and 2) showing spectral response and sensitivity analysis.}
+    \label{fig:tio2_sio2_t_s1s2}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-T_Sensor3_spectral.png}
+        \caption{Temperature spectral response - Sensor 3}
+        \label{fig:tio2_sio2_t_spec_s3}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-T_Sensor3_sensitivity.png}
+        \caption{Temperature sensitivity - Sensor 3}
+        \label{fig:tio2_sio2_t_sens_s3}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-T_Sensor4_spectral.png}
+        \caption{Temperature spectral response - Sensor 4}
+        \label{fig:tio2_sio2_t_spec_s4}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-T_Sensor4_sensitivity.png}
+        \caption{Temperature sensitivity - Sensor 4}
+        \label{fig:tio2_sio2_t_sens_s4}
+    \end{subfigure}
+    
+    \caption{Temperature characterization of TiO$_2$/SiO$_2$ FPI sensors (Sensors 3 and 4) showing spectral response and sensitivity analysis.}
+    \label{fig:tio2_sio2_t_s3s4}
+\end{figure}
+
+\subsubsection*{Liquid Crystal (LC) Temperature Measurements}
+
+The TiO$_2$/SiO$_2$ sensors coated with LC layers exhibit modified thermal characteristics. The high thermo-optic coefficient of the LC material interacts with the moderate index contrast of the TiO$_2$/SiO$_2$ stack, providing a distinct thermal response profile compared to the uncoated sensors.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-LC-T_Sensor1_spectral.png}
+        \caption{LC-T spectral response - Sensor 1}
+        \label{fig:tio2_sio2_lct_spec_s1}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-LC-T_Sensor1_sensitivity.png}
+        \caption{LC-T sensitivity - Sensor 1}
+        \label{fig:tio2_sio2_lct_sens_s1}
+    \end{subfigure}
+    
+    \vspace{0.3cm}
+    
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-LC-T_Sensor2_spectral.png}
+        \caption{LC-T spectral response - Sensor 2}
+        \label{fig:tio2_sio2_lct_spec_s2}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{plots/TiO2-SiO2-LC-T_Sensor2_sensitivity.png}
+        \caption{LC-T sensitivity - Sensor 2}
+        \label{fig:tio2_sio2_lct_sens_s2}
+    \end{subfigure}
+    
+    \caption{LC-Temperature characterization of TiO$_2$/SiO$_2$ FPI sensors (Sensors 1 and 2) showing spectral response and sensitivity analysis.}
+    \label{fig:tio2_sio2_lct_s1s2}
+\end{figure}
+
+
+\section{Comparative Analysis and Discussion}
+
+The experimental results from all four sensors of each material system demonstrate several key findings:
+
+\begin{itemize}
+    \item \textbf{Reproducibility:} All four sensors within each material system show consistent spectral response patterns and sensitivity values, confirming the reliability of the fabrication process and measurement methodology.
+    
+    \item \textbf{Si/SiO$_2$ sensors} exhibit the highest baseline sensitivity due to the large refractive index contrast ($\Delta n \approx 2.03$), making them ideal for applications requiring maximum detection capability in both temperature and refractive index sensing.
+    
+    \item \textbf{TiO$_2$/HfO$_2$ sensors} offer superior thermal and mechanical stability with moderate sensitivity ($\Delta n \approx 0.35$), suitable for harsh environment monitoring where long-term reliability is paramount.
+    
+    \item \textbf{TiO$_2$/SiO$_2$ sensors} provide an optimal balance between sensitivity ($\Delta n \approx 0.90$) and fabrication practicality, with excellent compatibility with standard fiber-optic manufacturing processes.
+    
+    \item \textbf{Liquid Crystal (LC) Integration:} Coating the FPI sensors with LC layers introduces a highly thermo-responsive medium. The LC's significant refractive index variation drastically enhances the overall thermal sensitivity and modifies the spectral response, demonstrating the versatility of the multilayer FPI platform for advanced, high-sensitivity thermal sensing and phase-transition monitoring applications.
+\end{itemize}
+
+The spectral response plots clearly show the resonance wavelength shifts in response to both refractive index variations and temperature changes. The sensitivity analysis demonstrates linear relationships between the measured parameters and resonance wavelength shifts across all sensors, confirming the suitability of these multilayer FPI sensors for quantitative measurement applications. The consistency across all four sensors validates the robustness of the proposed mathematical framework and fabrication methodology.
+
+\end{document}
