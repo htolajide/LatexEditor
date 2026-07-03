@@ -2,20 +2,14 @@ let currentFile = null;
 let editor;
 
 document.addEventListener('DOMContentLoaded', () => {
-    // Initialize CodeMirror
     editor = CodeMirror.fromTextArea(document.getElementById("editor-code"), {
         mode: "stex", theme: "dracula", lineNumbers: true, indentUnit: 4, tabSize: 4, lineWrapping: true, matchBrackets: true
     });
 
-    // Initialize Split.js for slidable panes
     Split(['#pane1', '#pane2', '#pane3'], {
-        sizes: [15, 55, 30],
-        minSize: [150, 200, 200],
-        gutterSize: 6,
-        cursor: 'col-resize'
+        sizes: [15, 55, 30], minSize: [150, 200, 200], gutterSize: 6, cursor: 'col-resize'
     });
 
-    // Event Listeners
     document.getElementById('newProjectBtn').addEventListener('click', () => document.getElementById('newProjectModal').style.display = 'flex');
     document.querySelector('.close-modal').addEventListener('click', () => document.getElementById('newProjectModal').style.display = 'none');
     document.getElementById('confirmNewProject').addEventListener('click', createNewProject);
@@ -25,30 +19,11 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('saveBtn').addEventListener('click', saveFile);
     document.getElementById('compileBtn').addEventListener('click', compileFile);
     document.getElementById('downloadBtn').addEventListener('click', () => { if(currentFile) window.location.href = `/api/project_file/${currentFile.replace('.tex', '.pdf')}`; });
-    document.getElementById('clearOutputBtn').addEventListener('click', () => { document.getElementById('outputLog').textContent = 'Ready.'; showLogView(); });
-
-    // View Toggle Buttons
-    document.getElementById('viewLogBtn').addEventListener('click', showLogView);
-    document.getElementById('viewPdfBtn').addEventListener('click', showPdfView);
 
     editor.on("keydown", (cm, event) => { if (event.ctrlKey && event.key === 's') { event.preventDefault(); saveFile(); } });
 
     loadProjects();
 });
-
-function showLogView() {
-    document.getElementById('logView').style.display = 'block';
-    document.getElementById('pdfView').style.display = 'none';
-    document.getElementById('viewLogBtn').classList.add('active-view');
-    document.getElementById('viewPdfBtn').classList.remove('active-view');
-}
-
-function showPdfView() {
-    document.getElementById('logView').style.display = 'none';
-    document.getElementById('pdfView').style.display = 'block';
-    document.getElementById('viewPdfBtn').classList.add('active-view');
-    document.getElementById('viewLogBtn').classList.remove('active-view');
-}
 
 async function loadProjects() {
     const list = document.getElementById('projectList');
@@ -58,6 +33,7 @@ async function loadProjects() {
         const projects = await res.json();
         list.innerHTML = '';
         if (projects.length === 0) { list.innerHTML = '<div style="padding:15px; color:#888; font-size:12px;">No projects. Click + to create.</div>'; return; }
+        
         projects.forEach(proj => {
             const header = document.createElement('div');
             header.className = 'project-header';
@@ -65,18 +41,22 @@ async function loadProjects() {
             nameSpan.innerHTML = `<i class="fas fa-chevron-right"></i> <i class="fas fa-folder"></i> ${proj}`;
             nameSpan.style.flex = '1';
             header.appendChild(nameSpan);
+            
             const deleteBtn = document.createElement('button');
             deleteBtn.innerHTML = '<i class="fas fa-trash"></i>';
             deleteBtn.className = 'delete-btn';
             deleteBtn.onclick = (e) => { e.stopPropagation(); if(confirm(`Delete "${proj}"?`)) { fetch('/api/delete_project', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ project_name: proj }) }).then(r => r.json()).then(d => { if(d.success) loadProjects(); }); } };
             header.appendChild(deleteBtn);
+            
             const treeContainer = document.createElement('div');
             treeContainer.className = 'tree-content';
+            
             nameSpan.addEventListener('click', () => {
                 const isExpanded = header.classList.toggle('expanded');
                 treeContainer.style.display = isExpanded ? 'block' : 'none';
                 if (isExpanded && treeContainer.children.length === 0) loadTree(proj, treeContainer);
             });
+            
             list.appendChild(header); list.appendChild(treeContainer);
         });
     } catch (e) { console.error(e); }
@@ -90,7 +70,7 @@ async function loadTree(projectName, container) {
         const ul = document.createElement('ul');
         renderTreeNodes(treeData, ul, projectName);
         container.appendChild(ul);
-    } catch (e) { container.innerHTML = '<li style="color:red">Error</li>'; }
+    } catch (e) { container.innerHTML = '<li style="color:red; padding:10px;">Error loading tree</li>'; }
 }
 
 function renderTreeNodes(nodes, parentUl, projectName) {
@@ -181,8 +161,6 @@ async function loadFile(filepath) {
         document.getElementById('saveBtn').disabled = false;
         document.getElementById('compileBtn').disabled = false;
         document.getElementById('downloadBtn').disabled = true;
-        document.getElementById('outputLog').textContent = `Loaded: ${filepath}`;
-        showLogView();
     } catch (e) { alert('Failed to load file'); }
 }
 
@@ -210,7 +188,6 @@ async function uploadProject() {
     if (files.length === 0) return;
     const formData = new FormData();
     for (let i = 0; i < files.length; i++) formData.append('files[]', files[i]);
-    document.getElementById('outputLog').textContent = 'Uploading...';
     try {
         const res = await fetch('/api/upload_project', { method: 'POST', body: formData });
         const data = await res.json();
@@ -223,30 +200,24 @@ async function compileFile() {
     await saveFile();
     const btn = document.getElementById('compileBtn');
     btn.disabled = true; btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Compiling...';
-    document.getElementById('outputLog').textContent = 'Compiling...';
-    showLogView();
     
     try {
         const res = await fetch('/api/compile', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ filename: currentFile }) });
         const data = await res.json();
         
         if (data.success && data.pdf_exists) {
-            document.getElementById('outputLog').textContent = data.log; // "Compilation successful!"
             document.getElementById('downloadBtn').disabled = false;
-            // Show PDF automatically
             document.getElementById('pdfFrame').src = data.pdf_url + '#toolbar=0&navpanes=0&scrollbar=1';
-            showPdfView();
+            document.getElementById('pdfFrame').style.display = 'block';
+            document.getElementById('pdfPlaceholder').style.display = 'none';
             showNotification('Compilation successful!', 'Success', 'success');
         } else {
-            // Show clean error message
-            document.getElementById('outputLog').textContent = data.log;
-            showNotification('Compilation failed. Check output pane.', 'Error', 'error');
+            showNotification('Compilation failed. Check console.', 'Error', 'error');
         }
-    } catch (e) { document.getElementById('outputLog').textContent = 'Error: ' + e.message; } 
+    } catch (e) { showNotification('Error: ' + e.message, 'Error', 'error'); } 
     finally { btn.disabled = false; btn.innerHTML = '<i class="fas fa-play"></i> Compile'; }
 }
 
-// Notification System
 function showNotification(message, title = 'Notification', type = 'info') {
     const modal = document.getElementById('notificationModal');
     document.getElementById('notificationTitle').textContent = title;
