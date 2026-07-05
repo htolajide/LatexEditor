@@ -207,7 +207,7 @@ async function compileFile() {
         
         if (data.success && data.pdf_exists) {
             document.getElementById('downloadBtn').disabled = false;
-            document.getElementById('pdfFrame').src = data.pdf_url + '#toolbar=0&navpanes=0&scrollbar=1';
+            document.getElementById('pdfFrame').src = data.pdf_url;
             document.getElementById('pdfFrame').style.display = 'block';
             document.getElementById('pdfPlaceholder').style.display = 'none';
             showNotification('Compilation successful!', 'Success', 'success');

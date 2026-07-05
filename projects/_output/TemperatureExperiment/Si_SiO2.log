@@ -1,9 +1,9 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.7.3)  3 JUL 2026 17:26
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.7.3)  3 JUL 2026 17:45
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**./TiO2_SiO2.tex
-(TiO2_SiO2.tex
+**./Si_SiO2.tex
+(Si_SiO2.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
 (C:\Users\Lenovo\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
@@ -196,8 +196,8 @@ Package: float 2001/11/08 v1.3d Float enhancements (AL)
 ftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count307
-) (TiO2_SiO2.aux)
-\openout1 = `TiO2_SiO2.aux'.
+) (Si_SiO2.aux)
+\openout1 = `Si_SiO2.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 13.
 LaTeX Font Info:    ... okay on input line 13.
@@ -277,149 +277,145 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: End \AtBeginDocument code.
-
-Overfull \hbox (12.83563pt too wide) in paragraph at lines 19--20
-\OT1/cmr/m/n/12 mul-ti-layer fiber-optic Fabry-P^^Serot in-ter-fer-om-e-ter (FP
-I) sen-sor con-fig-u-ra-tion. The TiO$[]$/SiO$[]$
- []
-
-<plots/TiO2-SiO2-RI_Sensor1_spectral.png, id=1, 722.7pt x 433.62pt>
-File: plots/TiO2-SiO2-RI_Sensor1_spectral.png Graphic file (type png)
-<use plots/TiO2-SiO2-RI_Sensor1_spectral.png>
-Package pdftex.def Info: plots/TiO2-SiO2-RI_Sensor1_spectral.png  used on input
- line 27.
+<plots/Si-SiO2-RI_Sensor1_spectral.png, id=1, 722.7pt x 433.62pt>
+File: plots/Si-SiO2-RI_Sensor1_spectral.png Graphic file (type png)
+<use plots/Si-SiO2-RI_Sensor1_spectral.png>
+Package pdftex.def Info: plots/Si-SiO2-RI_Sensor1_spectral.png  used on input l
+ine 27.
 (pdftex.def)             Requested size: 218.51521pt x 131.10594pt.
-<plots/TiO2-SiO2-RI_Sensor1_sensitivity.png, id=3, 578.16pt x 433.62pt>
-File: plots/TiO2-SiO2-RI_Sensor1_sensitivity.png Graphic file (type png)
-<use plots/TiO2-SiO2-RI_Sensor1_sensitivity.png>
-Package pdftex.def Info: plots/TiO2-SiO2-RI_Sensor1_sensitivity.png  used on in
-put line 34.
+<plots/Si-SiO2-RI_Sensor1_sensitivity.png, id=3, 578.16pt x 433.62pt>
+File: plots/Si-SiO2-RI_Sensor1_sensitivity.png Graphic file (type png)
+<use plots/Si-SiO2-RI_Sensor1_sensitivity.png>
+Package pdftex.def Info: plots/Si-SiO2-RI_Sensor1_sensitivity.png  used on inpu
+t line 34.
 (pdftex.def)             Requested size: 218.51521pt x 163.88408pt.
-<plots/TiO2-SiO2-RI_Sensor2_spectral.png, id=4, 722.7pt x 433.62pt>
-File: plots/TiO2-SiO2-RI_Sensor2_spectral.png Graphic file (type png)
-<use plots/TiO2-SiO2-RI_Sensor2_spectral.png>
-Package pdftex.def Info: plots/TiO2-SiO2-RI_Sensor2_spectral.png  used on input
- line 43.
+<plots/Si-SiO2-RI_Sensor2_spectral.png, id=4, 722.7pt x 433.62pt>
+File: plots/Si-SiO2-RI_Sensor2_spectral.png Graphic file (type png)
+<use plots/Si-SiO2-RI_Sensor2_spectral.png>
+Package pdftex.def Info: plots/Si-SiO2-RI_Sensor2_spectral.png  used on input l
+ine 43.
 (pdftex.def)             Requested size: 218.51521pt x 131.10594pt.
-<plots/TiO2-SiO2-RI_Sensor2_sensitivity.png, id=5, 578.16pt x 433.62pt>
-File: plots/TiO2-SiO2-RI_Sensor2_sensitivity.png Graphic file (type png)
-<use plots/TiO2-SiO2-RI_Sensor2_sensitivity.png>
-Package pdftex.def Info: plots/TiO2-SiO2-RI_Sensor2_sensitivity.png  used on in
-put line 50.
+<plots/Si-SiO2-RI_Sensor2_sensitivity.png, id=5, 578.16pt x 433.62pt>
+File: plots/Si-SiO2-RI_Sensor2_sensitivity.png Graphic file (type png)
+<use plots/Si-SiO2-RI_Sensor2_sensitivity.png>
+Package pdftex.def Info: plots/Si-SiO2-RI_Sensor2_sensitivity.png  used on inpu
+t line 50.
 (pdftex.def)             Requested size: 218.51521pt x 163.88408pt.
-[1
+ [1
 
 {C:/Users/Lenovo/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
-<plots/TiO2-SiO2-RI_Sensor3_spectral.png, id=14, 722.7pt x 433.62pt>
-File: plots/TiO2-SiO2-RI_Sensor3_spectral.png Graphic file (type png)
-<use plots/TiO2-SiO2-RI_Sensor3_spectral.png>
-Package pdftex.def Info: plots/TiO2-SiO2-RI_Sensor3_spectral.png  used on input
- line 63.
+<plots/Si-SiO2-RI_Sensor3_spectral.png, id=16, 722.7pt x 433.62pt>
+File: plots/Si-SiO2-RI_Sensor3_spectral.png Graphic file (type png)
+<use plots/Si-SiO2-RI_Sensor3_spectral.png>
+Package pdftex.def Info: plots/Si-SiO2-RI_Sensor3_spectral.png  used on input l
+ine 63.
 (pdftex.def)             Requested size: 218.51521pt x 131.10594pt.
-<plots/TiO2-SiO2-RI_Sensor3_sensitivity.png, id=15, 578.16pt x 433.62pt>
-File: plots/TiO2-SiO2-RI_Sensor3_sensitivity.png Graphic file (type png)
-<use plots/TiO2-SiO2-RI_Sensor3_sensitivity.png>
-Package pdftex.def Info: plots/TiO2-SiO2-RI_Sensor3_sensitivity.png  used on in
-put line 70.
+<plots/Si-SiO2-RI_Sensor3_sensitivity.png, id=17, 578.16pt x 433.62pt>
+File: plots/Si-SiO2-RI_Sensor3_sensitivity.png Graphic file (type png)
+<use plots/Si-SiO2-RI_Sensor3_sensitivity.png>
+Package pdftex.def Info: plots/Si-SiO2-RI_Sensor3_sensitivity.png  used on inpu
+t line 70.
 (pdftex.def)             Requested size: 218.51521pt x 163.88408pt.
-<plots/TiO2-SiO2-RI_Sensor4_spectral.png, id=16, 722.7pt x 433.62pt>
-File: plots/TiO2-SiO2-RI_Sensor4_spectral.png Graphic file (type png)
-<use plots/TiO2-SiO2-RI_Sensor4_spectral.png>
-Package pdftex.def Info: plots/TiO2-SiO2-RI_Sensor4_spectral.png  used on input
- line 79.
+<plots/Si-SiO2-RI_Sensor4_spectral.png, id=18, 722.7pt x 433.62pt>
+File: plots/Si-SiO2-RI_Sensor4_spectral.png Graphic file (type png)
+<use plots/Si-SiO2-RI_Sensor4_spectral.png>
+Package pdftex.def Info: plots/Si-SiO2-RI_Sensor4_spectral.png  used on input l
+ine 79.
 (pdftex.def)             Requested size: 218.51521pt x 131.10594pt.
-<plots/TiO2-SiO2-RI_Sensor4_sensitivity.png, id=17, 578.16pt x 433.62pt>
-File: plots/TiO2-SiO2-RI_Sensor4_sensitivity.png Graphic file (type png)
-<use plots/TiO2-SiO2-RI_Sensor4_sensitivity.png>
-Package pdftex.def Info: plots/TiO2-SiO2-RI_Sensor4_sensitivity.png  used on in
-put line 86.
+<plots/Si-SiO2-RI_Sensor4_sensitivity.png, id=19, 578.16pt x 433.62pt>
+File: plots/Si-SiO2-RI_Sensor4_sensitivity.png Graphic file (type png)
+<use plots/Si-SiO2-RI_Sensor4_sensitivity.png>
+Package pdftex.def Info: plots/Si-SiO2-RI_Sensor4_sensitivity.png  used on inpu
+t line 86.
 (pdftex.def)             Requested size: 218.51521pt x 163.88408pt.
- [2 <./plots/TiO2-SiO2-RI_Sensor1_spectral.png> <./plots/TiO2-SiO2-RI_Sensor1_s
-ensitivity.png> <./plots/TiO2-SiO2-RI_Sensor2_spectral.png> <./plots/TiO2-SiO2-
-RI_Sensor2_sensitivity.png>]
-<plots/TiO2-SiO2-T_Sensor1_spectral.png, id=26, 722.7pt x 433.62pt>
-File: plots/TiO2-SiO2-T_Sensor1_spectral.png Graphic file (type png)
-<use plots/TiO2-SiO2-T_Sensor1_spectral.png>
-Package pdftex.def Info: plots/TiO2-SiO2-T_Sensor1_spectral.png  used on input 
-line 101.
+
+[2 <./plots/Si-SiO2-RI_Sensor1_spectral.png> <./plots/Si-SiO2-RI_Sensor1_sensit
+ivity.png> <./plots/Si-SiO2-RI_Sensor2_spectral.png> <./plots/Si-SiO2-RI_Sensor
+2_sensitivity.png>]
+<plots/Si-SiO2-T_Sensor1_spectral.png, id=28, 722.7pt x 433.62pt>
+File: plots/Si-SiO2-T_Sensor1_spectral.png Graphic file (type png)
+<use plots/Si-SiO2-T_Sensor1_spectral.png>
+Package pdftex.def Info: plots/Si-SiO2-T_Sensor1_spectral.png  used on input li
+ne 101.
 (pdftex.def)             Requested size: 218.51521pt x 131.10594pt.
-<plots/TiO2-SiO2-T_Sensor1_sensitivity.png, id=27, 578.16pt x 433.62pt>
-File: plots/TiO2-SiO2-T_Sensor1_sensitivity.png Graphic file (type png)
-<use plots/TiO2-SiO2-T_Sensor1_sensitivity.png>
-Package pdftex.def Info: plots/TiO2-SiO2-T_Sensor1_sensitivity.png  used on inp
-ut line 108.
+<plots/Si-SiO2-T_Sensor1_sensitivity.png, id=29, 578.16pt x 433.62pt>
+File: plots/Si-SiO2-T_Sensor1_sensitivity.png Graphic file (type png)
+<use plots/Si-SiO2-T_Sensor1_sensitivity.png>
+Package pdftex.def Info: plots/Si-SiO2-T_Sensor1_sensitivity.png  used on input
+ line 108.
 (pdftex.def)             Requested size: 218.51521pt x 163.88408pt.
-<plots/TiO2-SiO2-T_Sensor2_spectral.png, id=28, 722.7pt x 433.62pt>
-File: plots/TiO2-SiO2-T_Sensor2_spectral.png Graphic file (type png)
-<use plots/TiO2-SiO2-T_Sensor2_spectral.png>
-Package pdftex.def Info: plots/TiO2-SiO2-T_Sensor2_spectral.png  used on input 
-line 117.
+<plots/Si-SiO2-T_Sensor2_spectral.png, id=30, 722.7pt x 433.62pt>
+File: plots/Si-SiO2-T_Sensor2_spectral.png Graphic file (type png)
+<use plots/Si-SiO2-T_Sensor2_spectral.png>
+Package pdftex.def Info: plots/Si-SiO2-T_Sensor2_spectral.png  used on input li
+ne 117.
 (pdftex.def)             Requested size: 218.51521pt x 131.10594pt.
-<plots/TiO2-SiO2-T_Sensor2_sensitivity.png, id=29, 578.16pt x 433.62pt>
-File: plots/TiO2-SiO2-T_Sensor2_sensitivity.png Graphic file (type png)
-<use plots/TiO2-SiO2-T_Sensor2_sensitivity.png>
-Package pdftex.def Info: plots/TiO2-SiO2-T_Sensor2_sensitivity.png  used on inp
-ut line 124.
+<plots/Si-SiO2-T_Sensor2_sensitivity.png, id=31, 578.16pt x 433.62pt>
+File: plots/Si-SiO2-T_Sensor2_sensitivity.png Graphic file (type png)
+<use plots/Si-SiO2-T_Sensor2_sensitivity.png>
+Package pdftex.def Info: plots/Si-SiO2-T_Sensor2_sensitivity.png  used on input
+ line 124.
 (pdftex.def)             Requested size: 218.51521pt x 163.88408pt.
- [3 <./plots/TiO2-SiO2-RI_Sensor3_spectral.png> <./plots/TiO2-SiO2-RI_Sensor3_s
-ensitivity.png> <./plots/TiO2-SiO2-RI_Sensor4_spectral.png> <./plots/TiO2-SiO2-
-RI_Sensor4_sensitivity.png>]
-<plots/TiO2-SiO2-T_Sensor3_spectral.png, id=37, 722.7pt x 433.62pt>
-File: plots/TiO2-SiO2-T_Sensor3_spectral.png Graphic file (type png)
-<use plots/TiO2-SiO2-T_Sensor3_spectral.png>
-Package pdftex.def Info: plots/TiO2-SiO2-T_Sensor3_spectral.png  used on input 
-line 137.
+ [3 <./plots/Si-SiO2-RI_Sensor3_spectral.png> <./plots/Si-SiO2-RI_Sensor3_sensi
+tivity.png> <./plots/Si-SiO2-RI_Sensor4_spectral.png> <./plots/Si-SiO2-RI_Senso
+r4_sensitivity.png>]
+<plots/Si-SiO2-T_Sensor3_spectral.png, id=39, 722.7pt x 433.62pt>
+File: plots/Si-SiO2-T_Sensor3_spectral.png Graphic file (type png)
+<use plots/Si-SiO2-T_Sensor3_spectral.png>
+Package pdftex.def Info: plots/Si-SiO2-T_Sensor3_spectral.png  used on input li
+ne 137.
 (pdftex.def)             Requested size: 218.51521pt x 131.10594pt.
-<plots/TiO2-SiO2-T_Sensor3_sensitivity.png, id=38, 578.16pt x 433.62pt>
-File: plots/TiO2-SiO2-T_Sensor3_sensitivity.png Graphic file (type png)
-<use plots/TiO2-SiO2-T_Sensor3_sensitivity.png>
-Package pdftex.def Info: plots/TiO2-SiO2-T_Sensor3_sensitivity.png  used on inp
-ut line 144.
+<plots/Si-SiO2-T_Sensor3_sensitivity.png, id=40, 578.16pt x 433.62pt>
+File: plots/Si-SiO2-T_Sensor3_sensitivity.png Graphic file (type png)
+<use plots/Si-SiO2-T_Sensor3_sensitivity.png>
+Package pdftex.def Info: plots/Si-SiO2-T_Sensor3_sensitivity.png  used on input
+ line 144.
 (pdftex.def)             Requested size: 218.51521pt x 163.88408pt.
-<plots/TiO2-SiO2-T_Sensor4_spectral.png, id=39, 722.7pt x 433.62pt>
-File: plots/TiO2-SiO2-T_Sensor4_spectral.png Graphic file (type png)
-<use plots/TiO2-SiO2-T_Sensor4_spectral.png>
-Package pdftex.def Info: plots/TiO2-SiO2-T_Sensor4_spectral.png  used on input 
-line 153.
+<plots/Si-SiO2-T_Sensor4_spectral.png, id=41, 722.7pt x 433.62pt>
+File: plots/Si-SiO2-T_Sensor4_spectral.png Graphic file (type png)
+<use plots/Si-SiO2-T_Sensor4_spectral.png>
+Package pdftex.def Info: plots/Si-SiO2-T_Sensor4_spectral.png  used on input li
+ne 153.
 (pdftex.def)             Requested size: 218.51521pt x 131.10594pt.
-<plots/TiO2-SiO2-T_Sensor4_sensitivity.png, id=40, 578.16pt x 433.62pt>
-File: plots/TiO2-SiO2-T_Sensor4_sensitivity.png Graphic file (type png)
-<use plots/TiO2-SiO2-T_Sensor4_sensitivity.png>
-Package pdftex.def Info: plots/TiO2-SiO2-T_Sensor4_sensitivity.png  used on inp
-ut line 160.
+<plots/Si-SiO2-T_Sensor4_sensitivity.png, id=42, 578.16pt x 433.62pt>
+File: plots/Si-SiO2-T_Sensor4_sensitivity.png Graphic file (type png)
+<use plots/Si-SiO2-T_Sensor4_sensitivity.png>
+Package pdftex.def Info: plots/Si-SiO2-T_Sensor4_sensitivity.png  used on input
+ line 160.
 (pdftex.def)             Requested size: 218.51521pt x 163.88408pt.
- [4 <./plots/TiO2-SiO2-T_Sensor1_spectral.png> <./plots/TiO2-SiO2-T_Sensor1_sen
-sitivity.png> <./plots/TiO2-SiO2-T_Sensor2_spectral.png> <./plots/TiO2-SiO2-T_S
-ensor2_sensitivity.png>]
-<plots/TiO2-SiO2-LC-T_Sensor1_spectral.png, id=48, 722.7pt x 433.62pt>
-File: plots/TiO2-SiO2-LC-T_Sensor1_spectral.png Graphic file (type png)
-<use plots/TiO2-SiO2-LC-T_Sensor1_spectral.png>
-Package pdftex.def Info: plots/TiO2-SiO2-LC-T_Sensor1_spectral.png  used on inp
-ut line 177.
+ [4 <./plots/Si-SiO2-T_Sensor1_spectral.png> <./plots/Si-SiO2-T_Sensor1_sensiti
+vity.png> <./plots/Si-SiO2-T_Sensor2_spectral.png> <./plots/Si-SiO2-T_Sensor2_s
+ensitivity.png>]
+<plots/Si-SiO2-LC-T_Sensor1_spectral.png, id=50, 722.7pt x 433.62pt>
+File: plots/Si-SiO2-LC-T_Sensor1_spectral.png Graphic file (type png)
+<use plots/Si-SiO2-LC-T_Sensor1_spectral.png>
+Package pdftex.def Info: plots/Si-SiO2-LC-T_Sensor1_spectral.png  used on input
+ line 177.
 (pdftex.def)             Requested size: 218.51521pt x 131.10594pt.
-<plots/TiO2-SiO2-LC-T_Sensor1_sensitivity.png, id=49, 578.16pt x 433.62pt>
-File: plots/TiO2-SiO2-LC-T_Sensor1_sensitivity.png Graphic file (type png)
-<use plots/TiO2-SiO2-LC-T_Sensor1_sensitivity.png>
-Package pdftex.def Info: plots/TiO2-SiO2-LC-T_Sensor1_sensitivity.png  used on 
-input line 184.
+<plots/Si-SiO2-LC-T_Sensor1_sensitivity.png, id=51, 578.16pt x 433.62pt>
+File: plots/Si-SiO2-LC-T_Sensor1_sensitivity.png Graphic file (type png)
+<use plots/Si-SiO2-LC-T_Sensor1_sensitivity.png>
+Package pdftex.def Info: plots/Si-SiO2-LC-T_Sensor1_sensitivity.png  used on in
+put line 184.
 (pdftex.def)             Requested size: 218.51521pt x 163.88408pt.
-<plots/TiO2-SiO2-LC-T_Sensor2_spectral.png, id=50, 722.7pt x 433.62pt>
-File: plots/TiO2-SiO2-LC-T_Sensor2_spectral.png Graphic file (type png)
-<use plots/TiO2-SiO2-LC-T_Sensor2_spectral.png>
-Package pdftex.def Info: plots/TiO2-SiO2-LC-T_Sensor2_spectral.png  used on inp
-ut line 193.
+<plots/Si-SiO2-LC-T_Sensor2_spectral.png, id=52, 722.7pt x 433.62pt>
+File: plots/Si-SiO2-LC-T_Sensor2_spectral.png Graphic file (type png)
+<use plots/Si-SiO2-LC-T_Sensor2_spectral.png>
+Package pdftex.def Info: plots/Si-SiO2-LC-T_Sensor2_spectral.png  used on input
+ line 193.
 (pdftex.def)             Requested size: 218.51521pt x 131.10594pt.
-<plots/TiO2-SiO2-LC-T_Sensor2_sensitivity.png, id=51, 578.16pt x 433.62pt>
-File: plots/TiO2-SiO2-LC-T_Sensor2_sensitivity.png Graphic file (type png)
-<use plots/TiO2-SiO2-LC-T_Sensor2_sensitivity.png>
-Package pdftex.def Info: plots/TiO2-SiO2-LC-T_Sensor2_sensitivity.png  used on 
-input line 200.
+<plots/Si-SiO2-LC-T_Sensor2_sensitivity.png, id=53, 578.16pt x 433.62pt>
+File: plots/Si-SiO2-LC-T_Sensor2_sensitivity.png Graphic file (type png)
+<use plots/Si-SiO2-LC-T_Sensor2_sensitivity.png>
+Package pdftex.def Info: plots/Si-SiO2-LC-T_Sensor2_sensitivity.png  used on in
+put line 200.
 (pdftex.def)             Requested size: 218.51521pt x 163.88408pt.
- [5 <./plots/TiO2-SiO2-T_Sensor3_spectral.png> <./plots/TiO2-SiO2-T_Sensor3_sen
-sitivity.png> <./plots/TiO2-SiO2-T_Sensor4_spectral.png> <./plots/TiO2-SiO2-T_S
-ensor4_sensitivity.png>] [6 <./plots/TiO2-SiO2-LC-T_Sensor1_spectral.png> <./pl
-ots/TiO2-SiO2-LC-T_Sensor1_sensitivity.png> <./plots/TiO2-SiO2-LC-T_Sensor2_spe
-ctral.png> <./plots/TiO2-SiO2-LC-T_Sensor2_sensitivity.png>] (TiO2_SiO2.aux)
+ [5 <./plots/Si-SiO2-T_Sensor3_spectral.png> <./plots/Si-SiO2-T_Sensor3_sensiti
+vity.png> <./plots/Si-SiO2-T_Sensor4_spectral.png> <./plots/Si-SiO2-T_Sensor4_s
+ensitivity.png>]
+[6 <./plots/Si-SiO2-LC-T_Sensor1_spectral.png> <./plots/Si-SiO2-LC-T_Sensor1_se
+nsitivity.png> <./plots/Si-SiO2-LC-T_Sensor2_spectral.png> <./plots/Si-SiO2-LC-
+T_Sensor2_sensitivity.png>] (Si_SiO2.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
@@ -427,12 +423,12 @@ L3 programming layer <2025-12-24>
  ) 
 Here is how much of TeX's memory you used:
  4376 strings out of 467871
- 78337 string characters out of 5417893
- 481283 words of memory out of 5000000
+ 77941 string characters out of 5417893
+ 481274 words of memory out of 5000000
  33245 multiletter control sequences out of 15000+600000
  635685 words of font info for 68 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 67i,8n,77p,582b,507s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 67i,8n,77p,580b,507s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/Lenovo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm
 /cmbx12.pfb><C:/Users/Lenovo/AppData/Local/Programs/MiKTeX/fonts/type1/public/a
 msfonts/cm/cmmi12.pfb><C:/Users/Lenovo/AppData/Local/Programs/MiKTeX/fonts/type
@@ -441,7 +437,7 @@ onts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Lenovo/AppData/Local/Programs
 /MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/Lenovo/AppData/Local
 /Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/Lenovo/AppDa
 ta/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on TiO2_SiO2.pdf (6 pages, 4588956 bytes).
+Output written on Si_SiO2.pdf (6 pages, 4716970 bytes).
 PDF statistics:
  97 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
